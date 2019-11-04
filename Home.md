@@ -10,4 +10,5 @@ Learn a lot while creating a real-world product
 
 ## Development practices
 - We write tests for every new thing
+- We would like a platform that is easy to navigate in, so that users don't get lost.
 - ...
